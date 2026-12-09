@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seenbangladesh.vercel.app/sitemap.xml
